@@ -1,0 +1,26 @@
+{
+  "name": "thoughts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "turbo": "^2.8.10"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github-work:kellybesongx/Thoughts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
