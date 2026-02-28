@@ -16,17 +16,6 @@ router.post('/', (req, res) => {
   console.log('WRITE latency:', latency, 'ms');
 });
 
-// router.get('/', async (req, res) => {
-//   const start = Date.now();
-//   const data = await getNotesHandler(req, res);
-//   const latency = Date.now() - start;
-
-//   console.log('READ latency:', latency, 'ms');
-//   console.log(data)
-
-//   res.json(data);
-// } )
-
 router.get('/', getNotesHandler)
 
 router.delete('/:id', deleteNoteHandler)
